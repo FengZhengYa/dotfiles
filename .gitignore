@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Neovim logs
+*.log
+
+# CCB session data (runtime-generated)
+.ccb/
+
+# Claude Code local settings
+.claude/
+
+# Install backups
+backups/
+
+# Local overrides (created by install.sh preserve-env mode)
+local/
+
+# Editor swap/backup files
+*.swp
+*.swo
+*~

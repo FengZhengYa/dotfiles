@@ -1,0 +1,17 @@
+[core]
+    editor = nvim
+    autocrlf = input
+[init]
+    defaultBranch = master
+[pull]
+    rebase = true
+[diff]
+    colorMoved = default
+[credential]
+    helper = osxkeychain
+[alias]
+    st = status
+    co = checkout
+    br = branch
+    ci = commit
+    lg = log --oneline --graph --decorate --all
